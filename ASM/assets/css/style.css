@@ -1,0 +1,354 @@
+/* Custom styles for Food Delivery */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.hero-section {
+    background: url('/ASM/assets/images/foodXDelivery.jpg') center/cover no-repeat;
+    color: white;
+    padding: 80px 0;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.restaurant-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.restaurant-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-item-card {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+.menu-item-card:hover {
+    transform: scale(1.02);
+}
+
+.menu-item-image {
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.price {
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #28a745, #20c997);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #218838, #1ea085);
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background: linear-gradient(45deg, #28a745, #20c997);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+
+.btn-success:hover {
+    background: linear-gradient(45deg, #218838, #1ea085);
+    transform: translateY(-2px);
+}
+
+.order-status {
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-confirmed {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.status-preparing {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-ready {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.status-picked_up {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+.status-delivered {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-cancelled {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.dashboard-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+.dashboard-card h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #28a745;
+}
+
+.tracking-map {
+    height: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    padding: 12px 15px;
+}
+
+.form-control:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    border: none;
+    font-weight: 600;
+}
+
+.pagination .page-link {
+    border-radius: 10px;
+    margin: 0 2px;
+}
+
+.alert {
+    border-radius: 10px;
+    border: none;
+}
+
+.badge {
+    border-radius: 20px;
+    padding: 8px 12px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section p {
+        font-size: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #28a745;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #218838;
+} 
+
+.cart-popup {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 40px;
+    width: 320px;
+    background: #fff;
+    border-radius: 10px;
+    z-index: 2000;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    padding: 0.5rem 1rem 1rem 1rem;
+}
+.cart-popup-header {
+    font-weight: bold;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+.cart-popup-footer {
+    border-top: 1px solid #eee;
+    padding-top: 0.5rem;
+    margin-top: 0.5rem;
+}
+.cart-popup .cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+.cart-popup .cart-item-name {
+    font-weight: 500;
+}
+.cart-popup .cart-item-qty {
+    color: #888;
+    font-size: 0.9rem;
+} 
+
+/* Popup sản phẩm vừa thêm vào giỏ hàng */
+#cart-added-popup {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    font-size: 1rem;
+    pointer-events: none;
+    animation: fadeInUp 0.3s;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+} 
+
+/* Mini Cart Popup */
+#mini-cart-popup {
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    border-radius: 10px;
+    min-width: 320px;
+    max-width: 380px;
+    font-size: 1rem;
+    pointer-events: auto;
+    animation: fadeInUp 0.3s;
+}
+#mini-cart-popup .mini-cart-remove {
+    padding: 2px 6px;
+}
+
+/* Cart Bar Styles */
+#cart-bar {
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    border-radius: 10px;
+    min-width: 320px;
+    max-width: 420px;
+    font-size: 0.9rem;
+    pointer-events: auto;
+    animation: fadeInUp 0.3s;
+    z-index: 10000;
+}
+
+#cart-bar .cart-bar-remove {
+    padding: 2px 6px;
+    font-size: 0.8rem;
+}
+
+#cart-bar-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+#cart-bar-list::-webkit-scrollbar {
+    width: 4px;
+}
+
+#cart-bar-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 2px;
+}
+
+#cart-bar-list::-webkit-scrollbar-thumb {
+    background: #28a745;
+    border-radius: 2px;
+}
+
+#cart-bar-list::-webkit-scrollbar-thumb:hover {
+    background: #218838;
+} 
